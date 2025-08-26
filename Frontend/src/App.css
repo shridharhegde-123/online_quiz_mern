@@ -1,42 +1,95 @@
- .App{
-  background-color:linear-gradient(rgb(186, 54, 54), rgb(206, 21, 21), rgb(171, 129, 129))
-} 
-/* -----------------topicquize page------------- */
-.topicdiv{
-  background-color:rgb(27,169,76)
-}
-.topicdivh1:hover{
-  font: weight 600px;;
-  font-size:larger;
-  /* font-style:italic; */
-  color:rgb(154, 87, 87)
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400,600&display=swap');
+
+body {
+  background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+  font-family: 'Open Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
 }
 
-
-/* ----------   anwer tag     ------------- */
-.hoverOption:hover{
- font-weight: bold
+.quiz-container {
+  background: #971010;
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 32px 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
 }
 
-/*  */
-.li-option-tag{
-  list-style-type: none;
+h2 {
+  color: #ff7e5f;
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: 600;
 }
 
-table, th, td {
-  border:1px solid black;
+.question {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
 }
 
-.finalresult{
-  /* position:absolute;
-   right:100px; 
-   bottom:10px */
-  margin-bottom: 50px;
-  float: right;
-  margin-right: 100px;
-  border-radius: 20px;
-
+.options {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
 }
-.finalresult:hover{
-  background-color:rgb(35, 135, 92)
+
+.options li {
+  background: #852424;
+  margin: 10px 0;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  font-size: 1rem;
+  color: #444;
+  border: 2px solid transparent;
+}
+
+.options li:hover {
+  background: #ffd6a0;
+  color: #ff7e5f;
+  border: 2px solid #ff7e5f;
+}
+
+.button {
+  display: block;
+  width: 100%;
+  background: #e1aa06;
+  color: #8b1e1e;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #feb47b;
+}
+
+.score-section {
+  text-align: center;
+}
+
+.progress {
+  text-align: right;
+  color: #888;
+  font-size: 0.95rem;
+}
+
+/* Change background color of quiz cards and login box */
+.quiz-card, .login-box {
+  background-color: #6de412;  /* Light gray-blue, change to your preferred color */
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+  margin-bottom: 24px;
+  color: #333; /* Optional: text color for contrast */
 }

@@ -38,7 +38,7 @@ export const Navbarnew = () => {
     <nav className="w-full bg-gray-900 text-white py-4 px-6 flex justify-between items-center shadow-md">
       {/* App Name */}
       <Link to="/" className="text-2xl font-bold tracking-wide text-yellow-400">
-        QuizMaster<span className="text-blue-400"> Pro</span>
+        Mind Spark Quiz App<span className="text-blue-400"></span>
       </Link>
 
       {/* Hamburger Menu for Mobile */}

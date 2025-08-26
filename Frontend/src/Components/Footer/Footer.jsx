@@ -8,7 +8,7 @@ export const Footer = () => {
         
         {/* Brand Info */}
         <div>
-          <h3 className="text-xl font-bold text-blue-400 border-b-2 border-white pb-1 w-fit">MERN-Quiz-App</h3>
+          <h3 className="text-xl font-bold text-blue-400 border-b-2 border-white pb-1 w-fit">Mind Spark Quiz App</h3>
           <p className="mt-2 text-sm">WHERE PASSION MEETS PERFECTION!</p>
         </div>
 
@@ -41,17 +41,17 @@ export const Footer = () => {
             <i className="fa fa-home mr-2"></i> Bengaluru
           </p>
           <p className="flex items-center text-sm">
-            <i className="fa fa-envelope mr-2"></i> example@email.com
+            <i className="fa fa-envelope mr-2"></i> mindspark@email.com
           </p>
           <p className="flex items-center text-sm">
-            <i className="fa fa-phone mr-2"></i> +91 98765 43210
+            <i className="fa fa-phone mr-2"></i> +91 9480729542
           </p>
         </div>
       </div>
 
       {/* Footer Bottom */}
       <p className="text-center text-sm mt-6 border-t border-gray-600 pt-4">
-        &copy; {new Date().getFullYear()} MERN Quiz App. All rights reserved.
+        &copy; {new Date().getFullYear()} Mind Spark Quiz App. All rights reserved.
       </p>
     </footer>
   );

@@ -5,8 +5,8 @@
 
 .register {
     width: 400px;
-    background: #fff;
-    border: 1px solid #dddfe2;
+    background: #d25b5b;
+    border: 1px solid #1761d0;
     box-shadow: 0 2px 4px rgb(0 0 0 / 10%), 0 8px 16px rgb(0 0 0 / 10%);
     border-radius: 8px;
     padding: 1rem;
@@ -19,7 +19,7 @@
 
 .register > input {
     border-radius: 8px;
-    border: 2px solid #dddfe2;
+    border: 2px solid #5686cf;
     outline: none;
     color: #1d2129;
     margin: 0.5rem 0;
@@ -29,9 +29,9 @@
 }
 
 .clicablediv {
-    background: #1877f2;
+    background: #a9da6e;
     border: 1px solid #1877f2;
-    color: #fff;
+    color: #090909;
     font-size: 1.25rem;
     padding: 0.5rem;
     margin: 0.5rem 0;
@@ -42,9 +42,9 @@
     margin-left: 24px;
 }
 .clicabledivRegsiter {
-    background: #1877f2;
+    background: #a1d24d;
     border: 1px solid #1877f2;
-    color: #fff;
+    color: #0e0d0d;
     font-size: 1.25rem;
     padding: 0.5rem;
     margin: 0.5rem 0;
