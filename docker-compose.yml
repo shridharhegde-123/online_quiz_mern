@@ -1,0 +1,31 @@
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: online-quiz-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  backend:
+    image: online-quiz-backend:latest
+    container_name: online-quiz-backend
+    ports:
+      - "4000:4000"
+    env_file:
+      - ./Backend/.env
+    environment:
+      DATABASE: mongodb://mongodb:27017/online_quiz
+    depends_on:
+      - mongodb
+
+  frontend:
+    image: online-quiz-frontend:latest
+    container_name: online-quiz-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  mongo-data:
