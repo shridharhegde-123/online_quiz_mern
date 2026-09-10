@@ -1,4 +1,16 @@
+# Environment variables
 .env
+backend/.env
+Frontend/.env
 
+# Dependencies
 node_modules/
-package-lock.json
+backend/node_modules/
+Frontend/node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+npm-debug.log*
