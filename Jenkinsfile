@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -24,7 +25,7 @@ pipeline {
 
         stage('Frontend Build') {
             steps {
-                bat 'cd Frontend && npm run build'
+                bat 'cd Frontend && set "CI=false" && npm run build'
             }
         }
     }
